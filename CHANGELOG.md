@@ -1,5 +1,25 @@
 # Changelog — Pantomime Paradox
 
+## 1.18.2 - 2026-12-05 - Masked Pack Shuffles and Joker Updates
+
+### Masked Buffoon Packs
+
+* After the face-up preview and flip, both Masked Buffoon Packs now use 1–7 visible card swaps with varied paths, speeds, and pauses. Two separate pairs can move at the same time.
+* Fixed a crash when skipping either pack during the preview or shuffle.
+
+### Shift Rerolls
+
+* Removed hover tooltips from Shift action and shop offer navigation buttons.
+* The shop panel now stays within the current window when dragged and remembers its manual position across shops and window sizes.
+* Automatic placement updates when a shop opens or when Overstock or Overstock Plus expands its offer row.
+
+### Joker Changes
+
+* **Fourth Dimension** creates a random Negative Joker, Negative Tarot card, and Negative Spectral card at the start of each Boss Blind. It also adds a playing card with a random enhancement, edition, and seal using the Marble Joker animation.
+* **Miner Mime** keeps its two Stone Card retriggers. Each time a scoring Stone Card triggers, it permanently gains 50 Chips plus the number of Stone Cards in the full deck. The tooltip shows the current bonus.
+* **Mireille Mime** is now Uncommon. She creates a random Spectral card every time a Boss Blind ability triggers, including repeat activations in the same fight, if there is room.
+
+
 ## 1.18.1 - 2026-11-15 - Task Mode and Shift Rerolls Compatibility
 
 ### Task Mode
