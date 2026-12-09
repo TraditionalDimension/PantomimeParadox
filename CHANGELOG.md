@@ -1,5 +1,20 @@
 # Changelog — Pantomime Paradox
 
+## 1.18.3 - 2026-12-09 - Masked Pack Shuffle Update
+
+### Masked Buffoon Packs
+
+* Both packs use more swaps as you clear Antes. The range is 1–4 swaps at Antes 1–2, 2–5 at Antes 3–4, 3–6 at Antes 5–6, 4–7 at Antes 7–8, and 5–7 from Ante 9 onward.
+* Two pairs now move together more often. They can trade neighboring slots or cross at different heights, with varied starts and speeds. Cards stay upright throughout the shuffle.
+* Shuffle speed follows the selected game speed. The face-up preview and initial flip keep their timing.
+* Added a rare shuffle that gathers every card into one pile, then deals them almost simultaneously into the original slots in a shuffled order. The base chance is 1 in 25, and each active **Oops! All 6s** doubles it.
+
+### Compatibility
+
+* Verified both shuffle types in singleplayer with all combinations of **Unprecedented Display**, **Ancient Enlightenment**, **Contract of Jimbo**, and **Showman's Secret** available through normal play. Also checked the free Mega pack from **Tag Repertoire** and the **Collection Album** bonus when that pack opens.
+* Verified both packs in a two-player **MP CO-OP 0.4.0** run with **MultiplayerAPI 1.0.8**, including voucher effects, Joker selection, and skipping mid-shuffle before continuing together.
+
+
 ## 1.18.2 - 2026-12-05 - Masked Pack Shuffles and Joker Updates
 
 ### Masked Buffoon Packs
