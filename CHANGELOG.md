@@ -1,5 +1,32 @@
 # Changelog — Pantomime Paradox
 
+## 1.18.4 - 2026-12-12 - Mime Effects and Masked Pack Fixes
+
+### Jokers
+
+* **Banker Mime** now counts **Platinum Cards** alongside Gold Cards and Gold Seals, both when scored and when held in hand. A Gold or Platinum Card with a Gold Seal gives **+70% of current Chips** in a single trigger.
+* Restored **Mimetracte**’s original effect. On the final hand of the round, only the **leftmost card held in hand** has a 1 in 2 chance to add a Charm Tag and give +45% of current Chips. Each retrigger of that card rolls again.
+* **Miner Mime** now gives permanent Chips to a Stone Card held in hand each time it grants a bonus during scoring. Retriggers count. Idle cards and end-of-round payouts do not grant upgrades.
+
+### Masked Buffoon Packs
+
+* Fixed a shuffle that could leave both sizes of **Masked Buffoon Pack** stuck when fewer Jokers were available than the pack could hold, including in **Showstreak**.
+* You can now pick from the Jokers that were actually dealt. A Mega pack with one available Joker lets you take it and finish the pack. An empty pack can still be skipped.
+* Reveal vouchers now check the rarity of the Joker actually dealt to each slot.
+
+### Card Descriptions and JokerDisplay
+
+* Highlighted current progress separately from the target on **Crystals**, **Vouch-Coup** and other counters. Restored missing highlights for quantities, actions and card names across all 15 languages.
+* **Crystals** now shows how many Hydro cards it can create. Corrected translated tooltips for **Lab Assistant Mime** and **Orbit Duchess**.
+* Updated **JokerDisplay** to count Platinum Cards and Gold Seals for Banker Mime and show Mimetracte’s leftmost-card condition. Progress, trigger counts and odds are easier to distinguish at a glance.
+
+### Multiplayer Compatibility
+
+* Added support for **CO-OP** matchmaking. With **CO-OP 0.4.1** on both clients, the host can select Chevron, Pale, Unbearable, Coral or Acid. Selling a charged **Mime's Reality** lowers the team’s Ante.
+* Changing Ante during an **Acid Deck** round no longer resets the first discard or first hand. **Chevron Deck** shop replacements now follow a consistent order on a shared seed.
+* Restored the Pantomime settings button in the **Multiplayer PvP 1.0.9** lobby. The guest’s open settings panel now refreshes when the host changes the rules.
+
+
 ## 1.18.3 - 2026-12-09 - Masked Pack Shuffle Update
 
 ### Masked Buffoon Packs
