@@ -1,5 +1,45 @@
 # Changelog — Pantomime Paradox
 
+## 1.18.5 - 2026-12-31 - Joker Balance and JokerDisplay
+
+### Jokers
+
+* **Archivist Lilac** now gains a permanent bonus to current Chips whenever you open a Booster Pack or use a Spectral card. Each gain equals her sell value at that moment in percentage points. Open a pack at $4, raise her sell value to $7 and use a Spectral card to reach **+11%**. Blueprint copies the scoring bonus without adding another stack.
+* **Waiter Mime** gives a random non-Boss Tag when you buy, sell or destroy a playing card with an edition. Jokers no longer qualify.
+* **Broken Double** shows a larger countdown when you skip a Booster Pack. Its colour follows the pack, with the usual orange for unknown packs. The sixth skip still turns it into **Oops! All 6s**.
+* All 36 optional buffs for vanilla Jokers now default to off. Existing choices are preserved.
+
+### Tag rewards
+
+| Joker | Shop rerolls | Main reward | Abyssal Tag |
+| --- | ---: | --- | ---: |
+| Sigma Mime | 3 | 46.5% Buffoon, 46.5% Masked | 7% |
+| Spectral Mime | 3 | 90% Ethereal | 10% |
+| Rare Mime | 4 | 91% Rare | 9% |
+| Uncommon Mime | 3 | 97% Uncommon | 3% |
+
+An **Abyssal Tag** now rolls **Hydro** 90% of the time and **The Soul** 10% of the time. Both cards have the Negative edition. Each Tag rolls its own reward.
+
+### Scoring and income
+
+* **Baron Mime** gains +1 Mult per qualifying discard. **Mime Costumer** gains +1 Mult per enhanced card played. **Mime Monopolist** pays $5 and **Polished Payroll** pays $4 per qualifying hand. These amounts no longer grow with Ante.
+* **Mime Aristocrat** pays $2 per Joker and consumable at the start of the round, up to $50. Previously it paid $3 each, up to $150.
+* **Steelworker Mime**, **Wild Marble**, **Prism of Edith** and **Sigil of Nora** add 40% of current Chips per trigger, down from 65%. **Jack Mime** drops from 50% to 40%, **Crystal Iris** from 50% to 25% and **Tenth Mime** from 25% to 15%.
+* **Fifth Mime** gives +25 Chips per 5. **Mime of Aces** gives +4 Mult per Ace. **Patron's Aura** gains X0.3 Mult per Voucher redeemed this run.
+
+### Rarity and price
+
+* **Junior Mime**, **Juliette Mime** and **Mime Alchemist** move from Common to Uncommon. Mime Alchemist now costs $8.
+* **Wild Marble** and **Nebula Mime** move from Uncommon to Rare.
+
+### Interface and multiplayer
+
+* **Simple display** is the new default for Pantomime Jokers. Turn it off in **Config** to see detailed JokerDisplay panels immediately. Each co-op player can choose their own view.
+* In the detailed view, fixed Tag reward weights appear as percentages. Rolls affected by Oops! All 6s retain the familiar **1 in 3** format, including bonus Orbital rolls with Space Joker. Lilac shows both the next gain and the accumulated percentage.
+* Updated Lilac and Waiter in all 15 languages. Filled in missing Shift and Mimetracte reminder strings in 13 languages.
+* Tested with **MP CO-OP 0.4.4** on two local clients. Lilac's progress, cash and Tag rewards belong to the player who earned them. Both players contribute to the same Blind target.
+
+
 ## 1.18.4 - 2026-12-12 - Mime Effects and Masked Pack Fixes
 
 ### Jokers
