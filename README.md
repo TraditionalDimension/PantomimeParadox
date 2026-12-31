@@ -1,39 +1,23 @@
-# Pantomime Paradox (Balatro mod)
+<h1 align="center">Pantomime Paradox</h1>
 
-This repository is primarily a **download page** for the mod.  
-➡ **Download the latest release here:**  
-https://github.com/TraditionalDimension/PantomimeParadox/releases/latest
+<p align="center">A Balatro expansion by <a href="https://traditionaldimension.github.io/">TraditionalDimension</a></p>
 
----
+<p align="center">
+  <strong><a href="https://github.com/TraditionalDimension/PantomimeParadox/releases/latest">Download</a></strong> ·
+  <a href="https://www.nexusmods.com/balatro/mods/592">Nexus Mods</a> ·
+  <a href="https://balatromods.miraheze.org/wiki/Pantomime_Paradox">Wiki</a>
+</p>
 
-## Requirements
-- Balatro (Steam)
-- Steamodded / SMODS
+The cards you keep can be just as powerful as the ones you play.
+
+- Build around new Jokers that reward cards held in hand.
+- Follow your favourite Joker through the shuffle in a Masked Buffoon Pack.
+- Try new decks and challenges, or mix and match optional game modes.
 
 ## Installation
-### Option A (recommended): Balatro Mod Manager
-Mod Manager (GitHub): https://github.com/skyline69/balatro-mod-manager, 
-Website: https://balatro-mod-manager.dasguney.com/about
 
-### Option B: Manual
-Installing Pantomime Paradox mod [Manual]:
-1. Download the archive from the latest release:
-   https://github.com/TraditionalDimension/PantomimeParadox/releases/latest
-2. Open archive and move folder (PantomimeParadox-<version>) from archive to "...\AppData\Roaming\Balatro\Mods" folder
-3. Open game and activate mod in 'mods' tab, if mod is disable
+Use [Balatro Mod Manager](https://github.com/skyline69/balatro-mod-manager) or install manually on Windows.
 
-Updating Pantomime Paradox mod [Manual]:
-1. Download the archive from the latest release:
-   https://github.com/TraditionalDimension/PantomimeParadox/releases/latest
-2. Delete folder of old version of mod along path '...\AppData\Roaming\Balatro\Mods'
-3. Open archive and move folder (PantomimeParadox-<version>) from the archive to "...\AppData\Roaming\Balatro\Mods" folder
-4. Open game and activate mod in 'mods' tab, if mod is disable
-
----
-
-## Links
-- NexusMods: https://www.nexusmods.com/balatro/mods/592
-- Modded Balatro Wiki: https://balatromods.miraheze.org/wiki/Pantomime_Paradox
-
-## Changelog
-See: [CHANGELOG.md](CHANGELOG.md)
+1. Install [Lovely](https://github.com/ethangreen-dev/lovely-injector) and [Steamodded](https://github.com/Steamodded/smods).
+2. Download the mod archive from [Releases](https://github.com/TraditionalDimension/PantomimeParadox/releases/latest).
+3. Extract the `PantomimeParadox` folder into `%AppData%\Balatro\Mods` and start Balatro.
