@@ -1,5 +1,42 @@
 # Changelog — Pantomime Paradox
 
+## 1.18.6 - 2027-01-01 - Balance, interface and mod compatibility
+
+### Joker balance
+
+* **Steelworker Mime** and **Jack Mime** now give **+30%** of current Chips per qualifying card, down from +40%.
+* **Banker Mime** gives **+10%** per qualifying enhancement or Gold Seal, down from +35%. A Gold Card with a Gold Seal counts twice for **+20%**.
+* **Leading Lady** gives **+50%** of current Chips for the first card held in hand, down from +75%.
+* **Curator Violet** starts at **X1.25** instead of X1.5. Her bonus per matching card and her Showman synergy are unchanged.
+* **Fourth Dimension** now has a base price of **$256**, up from $44.
+
+### Compatibility
+
+* Jokers, Vouchers and consumables now read modified values on the individual card. This includes effects from **All in Jest** and **Cryptid**. Numeric modifiers respect targets, progress counters, probability denominators and fixed Tag reward splits.
+* Updated tooltips across 15 languages and both JokerDisplay modes to use changing values. Ordinary odds keep the “1 in 3” format.
+* Added score preview support for 89 Jokers, Platinum and the Faded Seal in **Fantom’s Preview**, **Balatro Preview**, **FinalScorePreview** and **Multiplayer’s Preview**. Random outcomes can still differ from a preview.
+* Improved support for Amulet numbers and for continuing older runs with existing stacks and redeemed Vouchers.
+* When Hard or Impossible raises the winning Ante in a new solo run, it checks the scaled blind scores first. The run ends before a known invalid target. Mods that support larger scores can still extend the run.
+* External scaling is limited to 40 extra repetitions per effect and 100 for supported creation counts, target counts and slot changes.
+
+### Task Mode and Shift Rerolls
+
+* The task panel highlights relevant cards and actions. The larger counter turns blue while active, green on success and red on failure.
+* The single-hand score task now uses the final Violet Vessel requirement after difficulty and deck scaling. Very large goals and partial scores keep their precision during play.
+* The panel fits beside the Boss Blind, shop and PvP introduction. Dragging it still saves your preferred position. The Task Mode hint in New Run opens above the toggle to leave the Play button clear.
+* Shift Rerolls keeps the catalogue steady between pages. The price, free shifts, filters and optional technical keys are easier to read. Unaffordable shifts leave the catalogue available.
+* B closes the catalogue and returns focus to the shop. Escape clears the preview. Navigation stays active at both ends of the list. Touch dragging works without a mouse button, and open menus block dragging behind them.
+
+### Card text
+
+* Retriggers now read “1 more time” or “2 more times” as the effect changes. Updated the wording in all 15 languages and kept X for actual multipliers.
+* The Faded Seal tooltip on cards such as Ghosty Mime now includes the starting percentage.
+
+### Challenges
+
+* Fixed a mismatch between selected challenges and their rules when Multiplayer or another mod filters the list. The preview, tabs and Play button now follow the selected challenge.
+
+
 ## 1.18.5 - 2026-12-31 - Joker Balance and JokerDisplay
 
 ### Jokers
