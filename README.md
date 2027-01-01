@@ -2,24 +2,9 @@
 <p align="center"><strong>A Balatro expansion by TraditionalDimension</strong><br>
 <a href="#installation">Installation</a> · <a href="#behind-the-masks">Masked Packs</a> · <a href="#change-the-rules">Game modes</a></p>
 
-**Play the hearts. Keep the King.**
+**The author’s vision for a game update (aka DLC?).**
 
-Watch the King of Spades after the Flush scores. He never leaves your hand, yet every Joker in the lineup has a reason to notice him.
-
-![A Flush of hearts scores, then the Gold King of Spades triggers the entire lineup](media/king.gif)
-
-<details>
-<summary><strong>How does one King get the whole cast involved?</strong></summary>
-
-- **Steelworker Mime** spots a Gold Card.
-- **Banker Mime** counts both the Gold Card and its Gold Seal.
-- **Jack Mime** sees a face card.
-- **Leading Lady** cares where you put it. The King is first in line.
-- **Curator Violet** is looking for the King of Spades this round.
-
-Move the King one place to the right and Leading Lady will put a different card in the spotlight.
-
-</details>
+A major content mod for the game Balatro that aims to expand upon the vanilla gameplay builds and increase overall interest in replaying runs.
 
 ## Behind the masks
 
